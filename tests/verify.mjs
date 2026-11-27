@@ -11,10 +11,10 @@ const DOCS_DIR = path.join(ROOT, "docs");
 
 const EXPECTED_ZIPS = [
   "https://github.com/z121245017-ai/tablesnap-extension/releases/download/v1.0.0/tablesnap-extension-v1.0.0.zip",
-  "https://github.com/z121245017-ai/chatvault-extension/releases/download/v1.0.0/chatvault-extension-v1.0.0.zip",
+  "https://github.com/z121245017-ai/chatvault-extension/releases/download/v1.1.0/chatvault-extension-v1.1.0.zip",
   "https://github.com/z121245017-ai/clipscribe-extension/releases/download/v1.0.0/clipscribe-extension-v1.0.0.zip",
   "https://github.com/z121245017-ai/blurshield-extension/releases/download/v1.0.0/blurshield-extension-v1.0.0.zip",
-  "https://github.com/z121245017-ai/rednote-guard-extension/releases/download/v1.1.0/rednote-guard-exporter-v1.1.0.zip",
+  "https://github.com/z121245017-ai/rednote-guard-extension/releases/download/v1.2.0/rednote-guard-v1.2.0.zip",
   "https://github.com/z121245017-ai/novaguard-x402-extension/releases/download/v1.1.0/novaguard-x402-extension-v1.1.0.zip"
 ];
 

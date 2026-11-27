@@ -36,9 +36,9 @@
       id: "chatvault-extension",
       category: "ai",
       icon: "assets/icons/chatvault.png",
-      version: "v1.0.0",
-      zipBytes: 174606,
-      zipUrl: "https://github.com/z121245017-ai/chatvault-extension/releases/download/v1.0.0/chatvault-extension-v1.0.0.zip",
+      version: "v1.1.0",
+      zipBytes: 174573,
+      zipUrl: "https://github.com/z121245017-ai/chatvault-extension/releases/download/v1.1.0/chatvault-extension-v1.1.0.zip",
       demoUrl: "https://z121245017-ai.github.io/chatvault-extension/",
       privacyUrl: "https://z121245017-ai.github.io/chatvault-extension/privacy.html",
       repoUrl: "https://github.com/z121245017-ai/chatvault-extension",
@@ -46,20 +46,20 @@
       permissions: ["activeTab", "scripting", "storage"],
       hosts: [],
       zh: {
-        name: "ChatVault AI 对话无损导出",
-        storeTitle: "ChatVault - Export ChatGPT, DeepSeek & Claude to Markdown/PDF",
+        name: "ChatVault - DeepSeek 对话导出",
+        storeTitle: "ChatVault - DeepSeek 对话导出 Markdown",
         badge: "AI 与视频",
-        summary: "解决长对话虚拟滚动漏段、DeepSeek 思考过程错乱、LaTeX 公式丢失与免费导出水印问题。支持 ChatGPT、DeepSeek、Claude、Gemini 与 Perplexity，一键导出 Obsidian Markdown、JSON 与纯净 PDF。",
+        summary: "把 DeepSeek 网页对话导出为 Markdown / JSON，保留思考过程、公式和代码块。导出前先核对从顶到底每屏重叠消息，明确标注完整或部分导出，绝不静默少导，纯本地零上传。",
         privacyBadge: "connect-src 'none' · 纯本地零联网",
-        networkDesc: "完全离线（无任何外连请求）"
+        networkDesc: "仅限 chat.deepseek.com（零外连请求）"
       },
       en: {
-        name: "ChatVault — AI Chat Markdown & PDF Exporter",
-        storeTitle: "ChatVault - Export ChatGPT, DeepSeek & Claude to Markdown/PDF",
+        name: "ChatVault — DeepSeek Markdown Archiver",
+        storeTitle: "ChatVault - DeepSeek 对话导出 Markdown",
         badge: "AI & Video",
-        summary: "Export ChatGPT, DeepSeek, Claude, Gemini, and Perplexity threads without virtual-scroll truncation, broken <think> reasoning blocks, mangled LaTeX, or brand watermarks. Outputs Obsidian Markdown, JSON, and print-ready PDF.",
+        summary: "Export DeepSeek web chats to clean Markdown/JSON with <think> reasoning blocks, KaTeX LaTeX, and fenced code. Verifies top-to-bottom scroll overlap and explicitly labels complete vs partial reads locally.",
         privacyBadge: "connect-src 'none' · 100% Local",
-        networkDesc: "100% offline (zero outbound requests)"
+        networkDesc: "Scoped to chat.deepseek.com (zero network)"
       }
     },
     {
@@ -126,30 +126,30 @@
       id: "rednote-guard-extension",
       category: "content",
       icon: "assets/icons/rednote-guard.png",
-      version: "v1.1.0",
-      zipBytes: 173715,
-      zipUrl: "https://github.com/z121245017-ai/rednote-guard-extension/releases/download/v1.1.0/rednote-guard-exporter-v1.1.0.zip",
+      version: "v1.2.0",
+      zipBytes: 165655,
+      zipUrl: "https://github.com/z121245017-ai/rednote-guard-extension/releases/download/v1.2.0/rednote-guard-v1.2.0.zip",
       demoUrl: "https://z121245017-ai.github.io/rednote-guard-extension/",
       privacyUrl: "https://z121245017-ai.github.io/rednote-guard-extension/privacy.html",
       repoUrl: "https://github.com/z121245017-ai/rednote-guard-extension",
       pureLocal: true,
-      permissions: ["activeTab", "storage", "scripting"],
+      permissions: ["storage"],
       hosts: [],
       zh: {
-        name: "红书卫士 RedNote Guard",
-        storeTitle: "红书卫士 RedNote Guard - 小红书违禁词检测与笔记导出",
+        name: "红书卫士 - 发稿前敏感词自查",
+        storeTitle: "红书卫士 - 小红书发稿前敏感词自查",
         badge: "内容与表格",
-        summary: "怕发布限流又怕来路不明插件偷 Cookie 封号？红书卫士 100% 物理断网，发笔记前本地检测广告法极限词、医疗夸大词与引流敏感词并一键改写回填；同时支持笔记与评论无损导出 Excel CSV / Markdown / JSON。",
-        privacyBadge: "connect-src 'none' · 纯本地零联网",
-        networkDesc: "完全离线（不碰 Cookie，零外连）"
+        summary: "粘贴笔记标题和正文，在本机标出广告极限词、功效夸大、站外引流等值得复核的原句（只提示，不改稿）。智能降级常见误报语境，仅需 storage 单权限，不读网页不联网。",
+        privacyBadge: "connect-src 'none' · 仅 storage 权限",
+        networkDesc: "完全离线（不读网页、不碰 Cookie）"
       },
       en: {
-        name: "RedNote Guard — Xiaohongshu Draft Check & Exporter",
-        storeTitle: "红书卫士 RedNote Guard - 小红书违禁词检测与笔记导出",
+        name: "RedNote Guard — Read-Only Draft Pre-Check",
+        storeTitle: "红书卫士 - 小红书发稿前敏感词自查",
         badge: "Content & Tables",
-        summary: "Pre-check Xiaohongshu (RedNote) drafts offline for ad-law extreme words, efficacy overclaims, and off-platform triggers with 1-click compliant rewrites—plus local note & comment backup to Excel CSV, Obsidian Markdown, and JSON without touching cookies.",
-        privacyBadge: "connect-src 'none' · 100% Local",
-        networkDesc: "100% offline (zero cookies, zero network)"
+        summary: "Paste Xiaohongshu note titles and bodies to flag high-confidence extreme words and context-aware false positives locally—hint-only, never alters your text. Single storage permission; zero page access or network calls.",
+        privacyBadge: "connect-src 'none' · storage only",
+        networkDesc: "100% offline (no page access, zero cookies)"
       }
     },
     {
