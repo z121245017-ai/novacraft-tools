@@ -1,0 +1,10 @@
+{
+  "name": "novacraft-tools",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Unified showcase hub for 6 verified local-first NovaCraft Chrome extensions (MV3).",
+  "scripts": {
+    "verify": "node tests/verify.mjs"
+  }
+}

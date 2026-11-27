@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'none'; object-src 'none';" />
+  <title>NovaCraft Tools — 纯本地实用 Chrome 扩展矩阵</title>
+  <link rel="icon" href="assets/icons/tablesnap.png" type="image/png" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand" href="#top">
+        <span class="brand-mark" aria-hidden="true">N</span>
+        <span class="brand-text">
+          <strong>NovaCraft Tools</strong>
+          <small data-i18n="brandSub">Local-First Chrome Extensions</small>
+        </span>
+      </a>
+      <nav class="nav" aria-label="Primary">
+        <a href="#tools" data-i18n="navTools">工具矩阵</a>
+        <a href="#privacy" data-i18n="navPrivacy">隐私架构</a>
+        <a href="#sideload" data-i18n="navSideload">1分钟安装</a>
+        <a href="#coffee" data-i18n="navCoffee">☕ 赞赏</a>
+      </nav>
+      <button id="langToggle" class="lang-btn" type="button" aria-label="Switch language">
+        <span class="lang-pill active" data-lang-label="zh">中文</span>
+        <span class="lang-sep">/</span>
+        <span class="lang-pill" data-lang-label="en">EN</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-badges">
+          <span class="badge badge-emerald" data-i18n="heroBadge1">5/6 connect-src 'none' 纯本地零联网</span>
+          <span class="badge badge-blue" data-i18n="heroBadge2">Manifest V3 · 零登录墙 · 核心永久免费</span>
+          <span class="badge badge-slate" data-i18n="heroBadge3">开源可审计 · 直接下载 .zip</span>
+        </div>
+        <h1 data-i18n="heroTitle">告别会员墙与隐私焦虑，6 款即开即用的本地浏览器效率工具</h1>
+        <p class="hero-lead" data-i18n="heroLead">
+          针对真实 1 星差评痛点打造：不限行数导出表格与评论、无损备份 AI 对话与公式、双平台视频字幕一键提炼、截图前一键局部打码、小红书发布前合规自检，以及零钱包连接的安全预检。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#tools" data-i18n="heroCtaPrimary">浏览全部 6 款工具</a>
+          <a class="btn btn-secondary" href="#sideload" data-i18n="heroCtaSecondary">1 分钟离线安装教程</a>
+        </div>
+
+        <div class="stats-grid">
+          <div class="stat-item">
+            <strong class="stat-val">6</strong>
+            <span class="stat-label" data-i18n="stat1">已验证 MV3 扩展</span>
+          </div>
+          <div class="stat-item">
+            <strong class="stat-val">5 / 6</strong>
+            <span class="stat-label" data-i18n="stat2">物理断网 connect-src 'none'</span>
+          </div>
+          <div class="stat-item">
+            <strong class="stat-val">¥0 / $0</strong>
+            <span class="stat-label" data-i18n="stat3">核心能力无订阅墙、无水印</span>
+          </div>
+          <div class="stat-item">
+            <strong class="stat-val">1 min</strong>
+            <span class="stat-label" data-i18n="stat4">解压即载入 Chrome 使用</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="tools" class="section container">
+      <div class="section-head">
+        <div>
+          <h2 data-i18n="toolsTitle">工具矩阵</h2>
+          <p class="section-sub" data-i18n="toolsSub">每款工具均提供免费直装 .zip 压缩包、在线交互演示页、透明权限清单与独立隐私声明。</p>
+        </div>
+        <div class="filter-bar" role="tablist" aria-label="Tool categories">
+          <button class="filter-btn active" type="button" data-filter="all" data-i18n="filterAll">全部 (6)</button>
+          <button class="filter-btn" type="button" data-filter="content" data-i18n="filterContent">内容与表格 (2)</button>
+          <button class="filter-btn" type="button" data-filter="ai" data-i18n="filterAi">AI 与视频 (2)</button>
+          <button class="filter-btn" type="button" data-filter="security" data-i18n="filterSecurity">隐私与安全 (2)</button>
+        </div>
+      </div>
+
+      <div id="toolsGrid" class="tools-grid"></div>
+    </section>
+
+    <section id="privacy" class="section container">
+      <div class="section-head compact">
+        <div>
+          <h2 data-i18n="privacyTitle">权限与隐私透明矩阵</h2>
+          <p class="section-sub" data-i18n="privacySub">拒绝 &lt;all_urls&gt; 全局监听与暗箱上传。前 5 款在 Manifest 中声明 connect-src 'none' 物理断网；NovaGuard 仅在主动点击时查询显式白名单接口。</p>
+        </div>
+      </div>
+      <div class="table-card">
+        <div class="table-scroll">
+          <table class="privacy-table">
+            <thead>
+              <tr>
+                <th data-i18n="colTool">扩展名称</th>
+                <th data-i18n="colVersion">版本 &amp; 包体积</th>
+                <th data-i18n="colPerms">申请权限</th>
+                <th data-i18n="colNetwork">网络策略</th>
+                <th data-i18n="colPolicy">隐私政策</th>
+              </tr>
+            </thead>
+            <tbody id="privacyTableBody"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section id="sideload" class="section container">
+      <div class="section-head compact">
+        <div>
+          <h2 data-i18n="sideloadTitle">1 分钟 Chrome 离线安装指南（免梯子 · 开发者模式加载）</h2>
+          <p class="section-sub" data-i18n="sideloadSub">所有 .zip 均为打包验证后的完整构建产物，无需等待商店审核即可在 Chrome / Edge / Arc 浏览器中立即使用。</p>
+        </div>
+      </div>
+
+      <div class="steps-grid">
+        <article class="step-card">
+          <span class="step-num">1</span>
+          <h3 data-i18n="step1Title">下载并解压 .zip</h3>
+          <p data-i18n="step1Desc">点击上方任意工具的「下载 .zip 扩展包」，解压到一个不会误删的固定本地文件夹。</p>
+        </article>
+        <article class="step-card">
+          <span class="step-num">2</span>
+          <h3 data-i18n="step2Title">打开扩展管理页</h3>
+          <p data-i18n="step2Desc">在 Chrome 新标签页地址栏输入并访问 chrome://extensions/（或点击下方按钮一键复制地址）。</p>
+          <button id="copyExtUrlBtn" class="btn btn-xs btn-secondary" type="button" data-i18n="copyExtUrl">复制 chrome://extensions/</button>
+        </article>
+        <article class="step-card">
+          <span class="step-num">3</span>
+          <h3 data-i18n="step3Title">开启开发者模式</h3>
+          <p data-i18n="step3Desc">打开扩展管理页右上角的「开发者模式（Developer mode）」开关，仅需开启一次。</p>
+        </article>
+        <article class="step-card">
+          <span class="step-num">4</span>
+          <h3 data-i18n="step4Title">加载已解压扩展</h3>
+          <p data-i18n="step4Desc">点击左上角「加载已解压的扩展程序」，选中包含 manifest.json 的文件夹即可立即固定到工具栏使用。</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="coffee" class="section container">
+      <div class="coffee-card">
+        <div class="coffee-copy">
+          <span class="badge badge-amber" data-i18n="coffeeBadge">☕ 请作者喝咖啡 · Buy Me a Coffee</span>
+          <h2 data-i18n="coffeeTitle">干净、好用、不设卡 —— 如果这些工具帮到你</h2>
+          <p data-i18n="coffeeDesc">
+            NovaCraft Tools 坚持做「没有会员弹窗、没有品牌水印、不收集浏览历史」的小而美工具。全部 6 款扩展核心功能永久免费开放，如果你在整理数据、备份对话或准备截屏时省下了时间，欢迎微信扫码请作者喝杯咖啡支持持续维护。
+          </p>
+          <p class="coffee-note" data-i18n="coffeeNote">
+            纯自愿赞赏，绝不弹出遮挡或限制导出行数。
+          </p>
+        </div>
+        <div class="coffee-qr-box">
+          <img
+            id="coffeeQrImg"
+            src="assets/wechat-coffee-light.png"
+            alt="微信赞赏码 - 请作者喝咖啡"
+            width="240"
+            height="280"
+          />
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>NovaCraft Tools</strong>
+        <span data-i18n="footerDesc"> · 6 款开源本地优先 Chrome 扩展聚合页 · Manifest V3</span>
+      </div>
+      <div class="footer-links">
+        <a href="https://github.com/z121245017-ai/novacraft-tools" target="_blank" rel="noopener noreferrer">GitHub Hub</a>
+        <a href="#tools" data-i18n="footerTop">回到工具列表 ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
